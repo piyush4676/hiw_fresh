@@ -1,0 +1,18 @@
+export default function Hero() {
+  return (
+    <section className="flex flex-col items-center justify-center min-h-screen px-6 text-center bg-white">
+      <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-gray-900 mb-6">
+        HIW Fresh. <br />
+        <span className="text-orange-500">Drink with purpose.</span>
+      </h1>
+      <p className="text-xl text-gray-600 max-w-lg mb-10">
+        Cold-pressed at 5 AM. Delivered at 4°C. 
+        Pure immunity for Hyderabad's high-performers.
+      </p>
+      {/* This button leads to your WhatsApp flow */}
+      <button className="px-8 py-4 bg-black text-white rounded-full font-semibold hover:bg-gray-800 transition">
+        Start Your Subscription
+      </button>
+    </section>
+  )
+}
